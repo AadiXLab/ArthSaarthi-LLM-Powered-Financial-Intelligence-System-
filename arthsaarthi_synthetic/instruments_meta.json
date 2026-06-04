@@ -1,0 +1,28 @@
+{
+  "funds": {
+    "nifty_etf": {
+      "name": "NIFTY 50 ETF",
+      "weights": [1.0, 0.0, 0.0]
+    },
+    "sensex_etf": {
+      "name": "SENSEX ETF",
+      "weights": [1.0, 0.0, 0.0]
+    },
+    "sbi_bluechip": {
+      "name": "SBI Bluechip Fund",
+      "weights": [0.9, 0.1, 0.0]
+    },
+    "hdfc_corp_bond": {
+      "name": "HDFC Corporate Bond Fund",
+      "weights": [0.0, 1.0, 0.0]
+    },
+    "bharat_bond": {
+      "name": "Bharat Bond ETF",
+      "weights": [0.0, 1.0, 0.0]
+    },
+    "gold_etf": {
+      "name": "Gold ETF",
+      "weights": [0.0, 0.0, 1.0]
+    }
+  }
+}

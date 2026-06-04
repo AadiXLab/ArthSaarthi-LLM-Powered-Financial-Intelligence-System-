@@ -1,0 +1,7 @@
+id,type,cagr,vol
+nifty,asset,0.12,0.18
+sensex,asset,0.115,0.17
+sbi_bluechip,fund,0.13,0.16
+hdfc_corp_bond,fund,0.07,0.05
+bharat_bond,fund,0.065,0.04
+gold,asset,0.06,0.12
