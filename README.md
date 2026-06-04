@@ -19,7 +19,6 @@ It combines **financial computation**, **goal planning**, **live market data**, 
 * [How the AI Advisor Works](#how-the-ai-advisor-works)
 * [Goals Module](#goals-module)
 * [Financial Engine](#financial-engine)
-* [Screenshots](#screenshots)
 * [Future Improvements](#future-improvements)
 * [License](#license)
 
@@ -386,25 +385,6 @@ It handles:
 * goal feasibility calculations
 
 This part turns raw financial information into actionable planning.
-
----
-
-## Screenshots
-
-You can add project screenshots here later:
-
-* Dashboard
-* Profile Page
-* AI Advisor
-* Goals Page
-* Portfolio Page
-
-Example:
-
-```md
-![Dashboard](docs/screenshots/dashboard.png)
-![AI Advisor](docs/screenshots/advisor.png)
-```
 
 ---
 
