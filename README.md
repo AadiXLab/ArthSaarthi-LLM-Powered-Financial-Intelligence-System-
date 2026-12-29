@@ -1,8 +1,52 @@
-# ArthSaarthi
+<p align="center">
+  <img src=".github/assets/crimson-overview.svg" width="100%" alt="ArthSaarthi AI — financial intelligence prototype with FastAPI, NumPy, Monte Carlo simulation and Ollama."/>
+</p>
+
+# ArthSaarthi AI
 
 **ArthSaarthi** is an AI-powered financial planning platform that helps users understand their money, generate personalized investment plans, track financial goals, and ask an intelligent advisor questions about their portfolio.
 
 It combines **financial computation**, **goal planning**, **live market data**, **Monte Carlo simulation**, and **LLM-based AI advice** into one simple and interactive application.
+
+<p align="center">
+  <img alt="Python" src="https://img.shields.io/badge/Python-171017?style=for-the-badge&amp;logo=python&amp;logoColor=FB7185"/>
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-171017?style=for-the-badge&amp;logo=fastapi&amp;logoColor=FB7185"/>
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-171017?style=for-the-badge&amp;logo=numpy&amp;logoColor=FB7185"/>
+  <img alt="Ollama" src="https://img.shields.io/badge/Ollama-171017?style=for-the-badge&amp;logo=ollama&amp;logoColor=FB7185"/>
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-171017?style=for-the-badge&amp;logo=docker&amp;logoColor=FB7185"/>
+</p>
+
+<p align="center"><a href="#features">Features</a> · <a href="#system-architecture">Architecture</a> · <a href="#installation">Installation</a> · <a href="#financial-engine">Financial engine</a> · <a href="https://github.com/AadiXLab">Developer portfolio</a></p>
+
+## System architecture
+
+The documented design separates numerical financial calculations from the LLM-powered explanation layer.
+
+```mermaid
+flowchart TD
+    A[User profile and goals] --> B[FastAPI request validation]
+    B --> C[Financial computation engine]
+    C --> D[Allocation and goal analysis]
+    C --> E[Monte Carlo simulation]
+    C --> F[Market data integration]
+    D --> G[Saved financial plan]
+    E --> G
+    F --> G
+    G --> H[Dashboard and plan results]
+    G --> I[Structured conversation context]
+    J[User question] --> I
+    I --> K[Ollama / Llama 3]
+    K --> L[Conversational explanation]
+```
+
+| Layer | Responsibilities |
+| :-- | :-- |
+| **Backend API** | Request handling, validation and plan integration |
+| **Quantitative engine** | Allocation calculations, goal forecasting and Monte Carlo simulations |
+| **Data layer** | Saved plan data and external market-data integration |
+| **LLM layer** | Conversational explanations grounded in plan context |
+
+> **Repository scope:** Educational and demonstration prototype. The backend and computation modules are present in the public repository. The React dashboard is described in the original project documentation, but `frontend/package.json` was not present in the checked public branch. The frontend setup steps below apply only when the corresponding frontend source is available. This project is not represented as a production investment advisory service.
 
 ---
 
@@ -238,8 +282,8 @@ ArthSaarthi/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/arthsaarthi.git
-cd arthsaarthi
+git clone https://github.com/AadiXLab/ArthSaarthi-LLM-Powered-Financial-Intelligence-System-.git
+cd ArthSaarthi-LLM-Powered-Financial-Intelligence-System-
 ```
 
 ### 2. Install backend dependencies
@@ -248,7 +292,7 @@ cd arthsaarthi
 pip install -r requirements.txt
 ```
 
-### 3. Install frontend dependencies
+### 3. Install frontend dependencies (if frontend source is available)
 
 ```bash
 cd frontend
@@ -294,7 +338,7 @@ From the project root:
 uvicorn api.main:app --reload
 ```
 
-### Start the frontend
+### Start the frontend (if frontend source is available)
 
 From the frontend folder:
 
@@ -422,4 +466,6 @@ You may add your preferred license later, such as MIT.
 
 into one unified system.
 
-It is designed to help users make better financial decisions in a simple and interactive way.
+It is designed as an academic prototype to demonstrate financial computation and conversational AI in a single interface.
+
+<p align="center"><code>&lt; MODEL. SIMULATE. EXPLAIN. /&gt;</code></p>
